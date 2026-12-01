@@ -154,5 +154,41 @@
     "id": "0b993a5dacfe822a03aa9cb699b9f69869544020",
     "status": "active",
     "date_added": "2026-09-07"
+  },
+  {
+    "title": "Agent Orange exposure linked to higher Parkinson's risk in large US veterans study",
+    "category": "Research",
+    "summary": "An analysis of VA health records for nearly 4.5 million US veterans, followed for an average of 12.5 years, found Agent Orange exposure was associated with a 44% higher risk of Parkinson's disease. Risks of REM sleep behavior disorder and dementia with Lewy bodies were also higher. The link was stronger in veterans with direct or occupational exposure. This is an observational association, and the authors say more research is needed.",
+    "source_name": "Parkinson's News Today",
+    "source_url": "https://parkinsonsnewstoday.com/news/study-4m-us-veterans-ties-agent-orange-parkinsons-risk/",
+    "source_type": "news report",
+    "date_published": "2026-11-24",
+    "id": "16647714ba89245dcbe421f410799e31e4c3217b",
+    "status": "active",
+    "date_added": "2026-12-01"
+  },
+  {
+    "title": "Blood protein patterns may help track cognitive decline in Parkinson's",
+    "category": "Research",
+    "summary": "In an exploratory analysis of blood samples from two cohorts, researchers found proteins including cathepsin D, cathepsin Z and cystatin C were linked to poorer cognition and more severe motor symptoms. A model using selected proteins and clinical data explained about 36.5% of cognitive change, but it was tested on only 10 people. The researchers say a direct link is unproven and larger studies are needed.",
+    "source_name": "Parkinson's News Today",
+    "source_url": "https://parkinsonsnewstoday.com/news/blood-protein-levels-help-predict-parkinsons-cognitive-decline/",
+    "source_type": "news report",
+    "date_published": "2026-11-25",
+    "id": "b72929d9f4b0fa8a538c2d58baabe72195adb3de",
+    "status": "active",
+    "date_added": "2026-12-01"
+  },
+  {
+    "title": "FDA agrees to Annovis plan to combine safety data from buntanetap trials",
+    "category": "Clinical Trial",
+    "summary": "According to a company announcement, FDA agreed with Annovis Bio's plan to pool safety data from four buntanetap trials in Parkinson's and Alzheimer's, including a Phase 3 Parkinson's trial with 523 participants. The pooled data is meant to support a future drug application after six-month results from an ongoing Phase 3 Alzheimer's trial. This is not an approval, and FDA has not agreed to accept or approve an application.",
+    "source_name": "Parkinson's News Today",
+    "source_url": "https://parkinsonsnewstoday.com/news/annovis-pool-parkinsons-alzheimers-trial-data-safety-review/",
+    "source_type": "news report",
+    "date_published": "2026-11-24",
+    "id": "58402ab52987b84c744dbdcbc4d8ad3a1d8fe196",
+    "status": "active",
+    "date_added": "2026-12-01"
   }
 ]
