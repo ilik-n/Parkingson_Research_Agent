@@ -154,5 +154,41 @@
     "id": "0b993a5dacfe822a03aa9cb699b9f69869544020",
     "status": "active",
     "date_added": "2026-09-07"
+  },
+  {
+    "title": "Veterans exposed to Agent Orange had higher rates of Parkinson's disease",
+    "category": "Research",
+    "summary": "An observational study of about 4.5 million US veterans, published in JAMA Neurology, linked Agent Orange exposure to a 44% higher risk of Parkinson's disease and a 78% higher risk of REM sleep behavior disorder. Exposure was mostly self-reported, only about 7,600 veterans had direct exposure, and 98% of the group was male. The study shows an association, not proof of cause.",
+    "source_name": "Parkinson's News Today",
+    "source_url": "https://parkinsonsnewstoday.com/news/study-4m-us-veterans-ties-agent-orange-parkinsons-risk/",
+    "source_type": "news report",
+    "date_published": "2026-11-24",
+    "date_added": "2026-12-08",
+    "status": "active",
+    "id": "16647714ba89245dcbe421f410799e31e4c3217b"
+  },
+  {
+    "title": "Antibody drug exidavnemab found safe in small Phase 2a study; larger trials planned",
+    "category": "Clinical Trial",
+    "summary": "BioArctic reports that its alpha-synuclein antibody exidavnemab was safe and well tolerated in a Phase 2a trial of 38 people with Parkinson's or multiple system atrophy. Results come from the company, and the study was not designed to show the drug slows disease. Two Phase 2b trials are expected to start in the first half of 2027.",
+    "source_name": "Parkinson's News Today",
+    "source_url": "https://parkinsonsnewstoday.com/news/2-2027-trials-planned-parkinsons-drug-following-favorable-safety-results/",
+    "source_type": "news report",
+    "date_published": "2026-12-02",
+    "date_added": "2026-12-08",
+    "status": "active",
+    "id": "dc76eb3e5922f3f69665e41689b4e585ce1126e1"
+  },
+  {
+    "title": "Blood protein patterns linked to cognitive changes in Parkinson's, in early study",
+    "category": "Research",
+    "summary": "Researchers analyzing blood samples from existing Parkinson's cohorts found groups of proteins tied to worse thinking and motor symptoms, including cathepsin D, cathepsin Z and cystatin C. A model using 122 proteins explained about 36% of cognitive change, but it was tested on only 10 people. The authors call the work exploratory and say larger studies are needed.",
+    "source_name": "Parkinson's News Today",
+    "source_url": "https://parkinsonsnewstoday.com/news/blood-protein-levels-help-predict-parkinsons-cognitive-decline/",
+    "source_type": "news report",
+    "date_published": "2026-11-25",
+    "date_added": "2026-12-08",
+    "status": "active",
+    "id": "b72929d9f4b0fa8a538c2d58baabe72195adb3de"
   }
 ]
