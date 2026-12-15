@@ -154,5 +154,41 @@
     "id": "0b993a5dacfe822a03aa9cb699b9f69869544020",
     "status": "active",
     "date_added": "2026-09-07"
+  },
+  {
+    "title": "FDA grants RMAT status to experimental stem cell therapy XS411",
+    "category": "Treatment",
+    "summary": "XellSmart announced that the FDA granted Regenerative Medicine Advanced Therapy designation to XS411, an experimental cell therapy made from stem cell-derived dopamine-producing progenitor cells. The designation allows more frequent FDA discussions but does not mean the therapy is approved or proven. The company-reported Phase 1 results come from nine people, and a 30-person Phase 2 portion in China is in follow-up. The data are not yet peer reviewed.",
+    "source_name": "Parkinson's News Today",
+    "source_url": "https://parkinsonsnewstoday.com/news/fda-grants-rmat-designation-parkinsons-stem-cell-therapy/",
+    "source_type": "press release",
+    "date_published": "2026-12-10",
+    "id": "e40f6fc3c81bd60629c0c2ad47108527a7ff3bde",
+    "status": "active",
+    "date_added": "2026-12-15"
+  },
+  {
+    "title": "Antibody exidavnemab appears safe in small Phase 2a trial; larger trials planned for 2027",
+    "category": "Clinical Trial",
+    "summary": "BioArctic reported top-line results from the Phase 2a EXIST trial of exidavnemab, an antibody targeting aggregated alpha-synuclein, in 38 people with Parkinson's disease or multiple system atrophy. The company says the drug was safe and well tolerated, with no serious treatment-related adverse events. The trial was not designed to show benefit, the data are not peer reviewed, and two Phase 2b trials are planned for the first half of 2027.",
+    "source_name": "Parkinson's News Today",
+    "source_url": "https://parkinsonsnewstoday.com/news/2-2027-trials-planned-parkinsons-drug-following-favorable-safety-results/",
+    "source_type": "press release",
+    "date_published": "2026-12-02",
+    "id": "dc76eb3e5922f3f69665e41689b4e585ce1126e1",
+    "status": "active",
+    "date_added": "2026-12-15"
+  },
+  {
+    "title": "Combined and mind-body exercise linked to better thinking scores in Parkinson's",
+    "category": "Research",
+    "summary": "A network meta-analysis of 19 randomized trials, covering 844 people with Parkinson's, found combined and mind-body exercise were linked to higher MoCA cognitive scores than no exercise. Most comparisons between exercise types were not statistically significant, and certainty of evidence ranged from moderate to very low. The authors caution that the rankings are not conclusive proof that one type of exercise is better.",
+    "source_name": "Parkinson's News Today",
+    "source_url": "https://parkinsonsnewstoday.com/news/multiple-exercise-types-tied-better-cognition-parkinsons/",
+    "source_type": "peer-reviewed",
+    "date_published": "2026-12-08",
+    "id": "c6dead7c83a3e411e3350cc1c4a7ea49eaa675b9",
+    "status": "active",
+    "date_added": "2026-12-15"
   }
 ]
