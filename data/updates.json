@@ -154,5 +154,29 @@
     "id": "0b993a5dacfe822a03aa9cb699b9f69869544020",
     "status": "active",
     "date_added": "2026-09-07"
+  },
+  {
+    "title": "New Phase 2a trial will test two drugs in people at risk of Parkinson's before diagnosis",
+    "category": "Clinical Trial",
+    "summary": "The Michael J. Fox Foundation announced Path to Prevention, a Phase 2a platform trial of experimental drugs in adults aged 60 and older who have abnormal alpha-synuclein and dopamine-system changes but no Parkinson's diagnosis. The first two regimens, risvodetinib and dapansutrile, each plan 125 participants on active treatment plus placebo participants. First study treatment is expected in March 2027, and it is not yet known whether either drug can slow the disease.",
+    "source_name": "The Michael J. Fox Foundation (press release via PR Newswire)",
+    "source_url": "https://www.prnewswire.com/news-releases/the-michael-j-fox-foundation-launches-path-to-prevention-a-first-of-its-kind-trial-testing-whether-parkinsons-can-be-slowed-before-diagnosis-302963208.html",
+    "source_type": "press release",
+    "date_published": "2026-12-15",
+    "date_added": "2026-12-21",
+    "status": "active",
+    "id": "851504140a9e27af3ee63bffdb71cd81b973f791"
+  },
+  {
+    "title": "Blood test shows promise for telling Parkinson's apart from related disorders",
+    "category": "Research",
+    "summary": "Researchers expanded a blood metabolite biomarker by adding two markers and tested it in 152 people, including those with newly diagnosed Parkinson's, MSA, PSP, Alzheimer's and healthy controls. It distinguished Parkinson's from healthy controls with 94.9% accuracy, but was less reliable for PSP, at 63.3% correct identification. The study is small and the test is not yet a clinical diagnostic tool.",
+    "source_name": "npj Parkinson's Disease",
+    "source_url": "https://www.nature.com/articles/s41531-026-01645-9",
+    "source_type": "peer-reviewed",
+    "date_published": "2026-12-15",
+    "date_added": "2026-12-21",
+    "status": "active",
+    "id": "9f9bedd034bc978bd0f8d4111e8dd41edf648844"
   }
 ]
