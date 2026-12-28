@@ -154,5 +154,53 @@
     "id": "0b993a5dacfe822a03aa9cb699b9f69869544020",
     "status": "active",
     "date_added": "2026-09-07"
+  },
+  {
+    "title": "Early Phase 1b data: rexaceract lowers a Parkinson's biomarker, clinical benefit unproven",
+    "category": "Clinical Trial",
+    "summary": "In a Phase 1b trial of 21 people, the drug rexaceract was linked to a median 87% drop in spinal fluid glucosylsphingosine after one year, based on only nine paired samples. The results come from the company, not a peer-reviewed paper, and show no clinical benefit. Three participants stopped treatment because of adverse events, and a Phase 2 trial is planned.",
+    "source_name": "Parkinson's News Today",
+    "source_url": "https://parkinsonsnewstoday.com/news/experimental-treatment-tied-87-drop-parkinsons-biomarker/",
+    "source_type": "press release",
+    "date_published": "2026-12-23",
+    "date_added": "2026-12-28",
+    "status": "active",
+    "id": "6f7f4cc37611a85ddba79decc57ae26e321d44e1"
+  },
+  {
+    "title": "Buntanetap subgroup analysis suggests slower decline in some people, but needs confirmation",
+    "category": "Clinical Trial",
+    "summary": "The Phase 3 trial of buntanetap in more than 500 people with early Parkinson's missed its primary endpoint. A later post hoc analysis of people positive for alpha-synuclein on a skin test reported 44% less worsening than placebo. The company announced this, and the biomarker was not measured during the original trial, so further studies are needed.",
+    "source_name": "Parkinson's News Today",
+    "source_url": "https://parkinsonsnewstoday.com/news/parkinsons-treatment-tied-slower-decline-some-clinical-trial/",
+    "source_type": "press release",
+    "date_published": "2026-12-21",
+    "date_added": "2026-12-28",
+    "status": "active",
+    "id": "456ada082fc13d71ab14fca40cae7f1d2a609dd7"
+  },
+  {
+    "title": "New platform trial will test drugs in people at risk before a Parkinson's diagnosis",
+    "category": "Clinical Trial",
+    "summary": "The Michael J. Fox Foundation has launched Path to Prevention, a Phase 2a platform trial for adults aged 60 and over with abnormal alpha-synuclein and dopamine-system changes but no diagnosis. Each regimen plans 125 people on active treatment, starting with risvodetinib and dapansutrile. No results exist yet, and a positive biomarker does not mean someone will develop Parkinson's.",
+    "source_name": "Parkinson's News Today",
+    "source_url": "https://parkinsonsnewstoday.com/news/new-platform-trial-tests-therapies-ahead-parkinsons-diagnosis/",
+    "source_type": "press release",
+    "date_published": "2026-12-15",
+    "date_added": "2026-12-28",
+    "status": "active",
+    "id": "a0cdd69ca8c4111286f4c0d4923ee608082a71ad"
+  },
+  {
+    "title": "Blood test shows promise for telling Parkinson's apart from related disorders",
+    "category": "Research",
+    "summary": "A study of 152 people tested a blood metabolite panel for distinguishing early Parkinson's from multiple system atrophy, progressive supranuclear palsy, Alzheimer's and healthy controls. An expanded panel reached 84.9% overall accuracy, but only 63.3% sensitivity for progressive supranuclear palsy. The groups were small, so a larger independent cohort is needed to confirm the results.",
+    "source_name": "Parkinson's News Today",
+    "source_url": "https://parkinsonsnewstoday.com/news/blood-biomarker-help-distinguish-parkinsons-related-disorders/",
+    "source_type": "peer-reviewed",
+    "date_published": "2026-12-15",
+    "date_added": "2026-12-28",
+    "status": "active",
+    "id": "16d1651a14b8c028176dfd4cf78c891959b2eb2b"
   }
 ]
